@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T09:03:00+08:00",
-    "generated_at_display": "2026-11-28 09:03 (UTC+8)",
+    "generated_at": "2026-11-29T09:03:46+08:00",
+    "generated_at_display": "2026-11-29 09:03 (UTC+8)",
     "pool_size": 554,
     "kept_after_filter": 539,
     "top_n": 20,
@@ -23,8 +23,8 @@
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 481145,
-      "forks": 116842,
+      "stars": 482270,
+      "forks": 117055,
       "language": "TypeScript",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -37,18 +37,18 @@
         "dsh-plugin",
         "html"
       ],
-      "pushed_at": "2026-11-28T01:01:23Z",
+      "pushed_at": "2026-11-29T01:00:28Z",
       "created_at": "2026-04-14T00:51:32Z",
       "avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
-      "delta": 1346
+      "delta": 1125
     },
     {
       "rank": 2,
       "full_name": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 395355,
-      "forks": 83019,
+      "stars": 395409,
+      "forks": 83023,
       "language": "TypeScript",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -60,18 +60,18 @@
         "own-your-data",
         "personal"
       ],
-      "pushed_at": "2026-11-28T01:03:02Z",
+      "pushed_at": "2026-11-29T01:03:08Z",
       "created_at": "2025-11-24T10:16:47Z",
       "avatar": "https://avatars.githubusercontent.com/u/252820863?v=4",
-      "delta": 55
+      "delta": 54
     },
     {
       "rank": 3,
       "full_name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 328322,
-      "forks": 29184,
+      "stars": 329153,
+      "forks": 29291,
       "language": "Shell",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -84,18 +84,18 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "pushed_at": "2026-11-26T11:33:33Z",
+      "pushed_at": "2026-11-28T05:13:56Z",
       "created_at": "2025-10-09T19:45:18Z",
       "avatar": "https://avatars.githubusercontent.com/u/45416?v=4",
-      "delta": 826
+      "delta": 831
     },
     {
       "rank": 4,
       "full_name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 311873,
-      "forks": 45810,
+      "stars": 312506,
+      "forks": 45896,
       "language": "JavaScript",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -111,15 +111,15 @@
       "pushed_at": "2026-11-23T04:55:48Z",
       "created_at": "2026-01-18T00:51:51Z",
       "avatar": "https://avatars.githubusercontent.com/u/124439313?v=4",
-      "delta": 559
+      "delta": 633
     },
     {
       "rank": 5,
       "full_name": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 288047,
-      "forks": 35973,
+      "stars": 288435,
+      "forks": 36042,
       "language": "TypeScript",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -128,18 +128,18 @@
         "dsh",
         "dsh-plugin"
       ],
-      "pushed_at": "2026-11-22T11:00:05Z",
+      "pushed_at": "2026-11-28T12:36:09Z",
       "created_at": "2026-08-13T11:56:32Z",
       "avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
-      "delta": 422
+      "delta": 388
     },
     {
       "rank": 6,
       "full_name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 266600,
-      "forks": 60511,
+      "stars": 266783,
+      "forks": 60601,
       "language": "Python",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -152,18 +152,18 @@
         "claude-code",
         "codex"
       ],
-      "pushed_at": "2026-11-28T00:41:37Z",
+      "pushed_at": "2026-11-29T01:01:01Z",
       "created_at": "2025-07-22T22:22:28Z",
       "avatar": "https://avatars.githubusercontent.com/u/134168893?v=4",
-      "delta": 200
+      "delta": 183
     },
     {
       "rank": 7,
       "full_name": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 212333,
-      "forks": 61689,
+      "stars": 212400,
+      "forks": 61686,
       "language": "TypeScript",
       "category": "工作流 / 自动化",
       "topics": [
@@ -176,18 +176,18 @@
         "integration-framework",
         "integrations"
       ],
-      "pushed_at": "2026-11-27T22:35:13Z",
+      "pushed_at": "2026-11-28T22:00:21Z",
       "created_at": "2019-06-22T09:24:21Z",
       "avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
-      "delta": 21
+      "delta": 67
     },
     {
       "rank": 8,
       "full_name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "stars": 211689,
-      "forks": 11144,
+      "stars": 212332,
+      "forks": 11229,
       "language": "TypeScript",
       "category": "RAG / 检索与数据",
       "topics": [
@@ -200,18 +200,18 @@
         "data-extraction",
         "html-to-markdown"
       ],
-      "pushed_at": "2026-11-27T21:29:58Z",
+      "pushed_at": "2026-11-28T13:04:53Z",
       "created_at": "2024-04-15T21:02:29Z",
       "avatar": "https://avatars.githubusercontent.com/u/135057108?v=4",
-      "delta": 737
+      "delta": 643
     },
     {
       "rank": 9,
       "full_name": "tensorflow/tensorflow",
       "url": "https://github.com/tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
-      "stars": 201728,
-      "forks": 77346,
+      "stars": 201744,
+      "forks": 77298,
       "language": "C++",
       "category": "模型框架与推理",
       "topics": [
@@ -224,18 +224,18 @@
         "python",
         "tensorflow"
       ],
-      "pushed_at": "2026-11-27T23:37:59Z",
+      "pushed_at": "2026-11-29T00:58:49Z",
       "created_at": "2015-11-07T01:19:20Z",
       "avatar": "https://avatars.githubusercontent.com/u/15658638?v=4",
-      "delta": -134
+      "delta": 16
     },
     {
       "rank": 10,
       "full_name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 200135,
-      "forks": 11380,
+      "stars": 200835,
+      "forks": 11429,
       "language": "JavaScript",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -251,15 +251,15 @@
       "pushed_at": "2026-11-22T02:31:58Z",
       "created_at": "2026-06-12T00:52:37Z",
       "avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
-      "delta": 759
+      "delta": 700
     },
     {
       "rank": 11,
       "full_name": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "stars": 188330,
-      "forks": 19243,
+      "stars": 188418,
+      "forks": 19267,
       "language": "Go",
       "category": "模型框架与推理",
       "topics": [
@@ -272,18 +272,18 @@
         "llama",
         "llm"
       ],
-      "pushed_at": "2026-11-27T21:07:02Z",
+      "pushed_at": "2026-11-29T00:02:31Z",
       "created_at": "2023-06-26T19:39:32Z",
       "avatar": "https://avatars.githubusercontent.com/u/151674099?v=4",
-      "delta": 89
+      "delta": 88
     },
     {
       "rank": 12,
       "full_name": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-      "stars": 188214,
-      "forks": 45826,
+      "stars": 188218,
+      "forks": 45820,
       "language": "Python",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -296,18 +296,18 @@
         "gpt",
         "llama-api"
       ],
-      "pushed_at": "2026-11-28T00:04:47Z",
+      "pushed_at": "2026-11-29T00:55:34Z",
       "created_at": "2023-03-16T09:21:07Z",
       "avatar": "https://avatars.githubusercontent.com/u/130738209?v=4",
-      "delta": 10
+      "delta": 4
     },
     {
       "rank": 13,
       "full_name": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "stars": 169321,
-      "forks": 35326,
+      "stars": 169331,
+      "forks": 35328,
       "language": "Python",
       "category": "模型框架与推理",
       "topics": [
@@ -320,18 +320,18 @@
         "llm",
         "machine-learning"
       ],
-      "pushed_at": "2026-11-27T23:34:32Z",
+      "pushed_at": "2026-11-28T22:10:12Z",
       "created_at": "2018-10-29T13:56:00Z",
       "avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-      "delta": -56
+      "delta": 10
     },
     {
       "rank": 14,
       "full_name": "AUTOMATIC1111/stable-diffusion-webui",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
       "description": "Stable Diffusion web UI",
-      "stars": 165395,
-      "forks": 30991,
+      "stars": 165404,
+      "forks": 30976,
       "language": "Python",
       "category": "生成式内容",
       "topics": [
@@ -347,15 +347,15 @@
       "pushed_at": "2026-03-02T07:00:53Z",
       "created_at": "2022-08-22T14:05:26Z",
       "avatar": "https://avatars.githubusercontent.com/u/20920490?v=4",
-      "delta": 4
+      "delta": 9
     },
     {
       "rank": 15,
       "full_name": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 162029,
-      "forks": 25568,
+      "stars": 162068,
+      "forks": 25577,
       "language": "Python",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -368,18 +368,18 @@
         "claude",
         "deepseek"
       ],
-      "pushed_at": "2026-11-28T00:50:57Z",
+      "pushed_at": "2026-11-29T00:49:51Z",
       "created_at": "2023-04-12T07:40:24Z",
       "avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
-      "delta": 71
+      "delta": 39
     },
     {
       "rank": 16,
       "full_name": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 159699,
-      "forks": 23169,
+      "stars": 159751,
+      "forks": 23180,
       "language": "Svelte",
       "category": "模型框架与推理",
       "topics": [
@@ -395,15 +395,15 @@
       "pushed_at": "2026-11-27T16:00:01Z",
       "created_at": "2023-10-06T22:08:27Z",
       "avatar": "https://avatars.githubusercontent.com/u/158137808?v=4",
-      "delta": 51
+      "delta": 52
     },
     {
       "rank": 17,
       "full_name": "langflow-ai/langflow",
       "url": "https://github.com/langflow-ai/langflow",
       "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-      "stars": 156989,
-      "forks": 10460,
+      "stars": 157012,
+      "forks": 10465,
       "language": "Python",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -414,18 +414,18 @@
         "multiagent",
         "react-flow"
       ],
-      "pushed_at": "2026-11-28T00:25:43Z",
+      "pushed_at": "2026-11-29T00:32:40Z",
       "created_at": "2023-02-08T22:28:03Z",
       "avatar": "https://avatars.githubusercontent.com/u/85702467?v=4",
-      "delta": 15
+      "delta": 23
     },
     {
       "rank": 18,
       "full_name": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 154276,
-      "forks": 14847,
+      "stars": 154631,
+      "forks": 14879,
       "language": "Python",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -438,18 +438,18 @@
         "codex",
         "cursor"
       ],
-      "pushed_at": "2026-11-27T02:53:36Z",
+      "pushed_at": "2026-11-28T20:36:44Z",
       "created_at": "2026-04-03T15:49:07Z",
       "avatar": "https://avatars.githubusercontent.com/u/297659074?v=4",
-      "delta": 413
+      "delta": 355
     },
     {
       "rank": 19,
       "full_name": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 152316,
-      "forks": 13681,
+      "stars": 152723,
+      "forks": 13709,
       "language": "Python",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -464,15 +464,15 @@
       "pushed_at": "2026-11-26T21:54:22Z",
       "created_at": "2025-08-21T22:54:31Z",
       "avatar": "https://avatars.githubusercontent.com/u/9919?v=4",
-      "delta": 657
+      "delta": 407
     },
     {
       "rank": 20,
       "full_name": "langchain-ai/langchain",
       "url": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
-      "stars": 150100,
-      "forks": 25185,
+      "stars": 150114,
+      "forks": 25196,
       "language": "Python",
       "category": "AI Agent / 编程助手",
       "topics": [
@@ -485,71 +485,71 @@
         "enterprise",
         "framework"
       ],
-      "pushed_at": "2026-11-27T08:21:12Z",
+      "pushed_at": "2026-11-28T22:37:30Z",
       "created_at": "2022-10-17T02:58:36Z",
       "avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
-      "delta": 59
+      "delta": 14
     }
   ],
   "excluded": [
     {
       "full_name": "f/prompts.chat",
-      "stars": 178702,
+      "stars": 178793,
       "reason": "Prompt 合集，非可运行软件项目"
     },
     {
       "full_name": "Snailclimb/JavaGuide",
-      "stars": 159694,
+      "stars": 159699,
       "reason": "Java 面试指南，AI 仅为附带章节"
     },
     {
       "full_name": "x1xhlol/system-prompts-and-models-of-ai-tools",
-      "stars": 144900,
+      "stars": 144914,
       "reason": "系统提示词合集，非软件项目"
     },
     {
       "full_name": "shadcn-ui/ui",
-      "stars": 129272,
+      "stars": 129358,
       "reason": "前端 UI 组件库，与 AI 无实质关联"
     },
     {
       "full_name": "microsoft/generative-ai-for-beginners",
-      "stars": 124441,
+      "stars": 124497,
       "reason": "教学课程"
     },
     {
       "full_name": "supabase/supabase",
-      "stars": 115491,
+      "stars": 115518,
       "reason": "通用 Postgres 平台，与 AI 无实质关联"
     },
     {
       "full_name": "rasbt/LLMs-from-scratch",
-      "stars": 109157,
+      "stars": 109209,
       "reason": "教材式教程，非工程可用项目"
     },
     {
       "full_name": "D4Vinci/Scrapling",
-      "stars": 106403,
+      "stars": 106828,
       "reason": "通用爬虫框架，AI 属性弱"
     },
     {
       "full_name": "punkpeye/awesome-mcp-servers",
-      "stars": 98579,
+      "stars": 98614,
       "reason": "Awesome 清单，无实际代码实现"
     },
     {
       "full_name": "microsoft/ML-For-Beginners",
-      "stars": 92518,
+      "stars": 92525,
       "reason": "教学课程"
     },
     {
       "full_name": "opencv/opencv",
-      "stars": 91749,
+      "stars": 91761,
       "reason": "通用计算机视觉库，非 AI 原生项目"
     },
     {
       "full_name": "datawhalechina/hello-agents",
-      "stars": 88101,
+      "stars": 88148,
       "reason": "教程，非可运行项目"
     }
   ]
