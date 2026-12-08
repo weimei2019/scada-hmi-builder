@@ -473,5 +473,30 @@
    "stablyai/orca": 154273,
    "github/spec-kit": 153690
   }
+ },
+ {
+  "date": "2026-12-08",
+  "stars": {
+   "morluto/rea": 492559,
+   "openclaw/openclaw": 395817,
+   "obra/superpowers": 334470,
+   "affaan-m/ECC": 318561,
+   "deepseek-ai/deepseek-harness": 291945,
+   "NousResearch/hermes-agent": 269028,
+   "firecrawl/firecrawl": 218002,
+   "n8n-io/n8n": 213420,
+   "DietrichGebert/ponytail": 206647,
+   "tensorflow/tensorflow": 201441,
+   "ollama/ollama": 189517,
+   "Significant-Gravitas/AutoGPT": 188344,
+   "huggingface/transformers": 169724,
+   "AUTOMATIC1111/stable-diffusion-webui": 165416,
+   "stablyai/orca": 163340,
+   "langgenius/dify": 162600,
+   "open-webui/open-webui": 160480,
+   "Graphify-Labs/graphify": 158198,
+   "langflow-ai/langflow": 157148,
+   "github/spec-kit": 154386
+  }
  }
 ]
