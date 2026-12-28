@@ -973,5 +973,30 @@
    "langflow-ai/langflow": 157536,
    "github/spec-kit": 157097
   }
+ },
+ {
+  "date": "2026-12-28",
+  "stars": {
+   "morluto/rea": 512752,
+   "openclaw/openclaw": 396932,
+   "obra/superpowers": 344566,
+   "affaan-m/ECC": 330457,
+   "deepseek-ai/deepseek-harness": 301188,
+   "NousResearch/hermes-agent": 276699,
+   "firecrawl/firecrawl": 224628,
+   "DietrichGebert/ponytail": 220583,
+   "stablyai/orca": 217162,
+   "n8n-io/n8n": 215762,
+   "tensorflow/tensorflow": 200381,
+   "ollama/ollama": 191631,
+   "Significant-Gravitas/AutoGPT": 188776,
+   "huggingface/transformers": 170420,
+   "Graphify-Labs/graphify": 165615,
+   "AUTOMATIC1111/stable-diffusion-webui": 165534,
+   "langgenius/dify": 163837,
+   "open-webui/open-webui": 162266,
+   "langflow-ai/langflow": 157557,
+   "github/spec-kit": 157273
+  }
  }
 ]
